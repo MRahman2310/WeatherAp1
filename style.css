@@ -1,0 +1,18 @@
+*{box-sizing:border-box;font-family:Inter, system-ui, sans-serif}
+body{margin:0;background:linear-gradient(180deg,#e7f0ff,#ffffff);min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px}
+.container{width:100%;max-width:720px;background:#fff;border-radius:12px;box-shadow:0 10px 30px rgba(2,6,23,0.08);padding:28px}
+h1{margin:0 0 14px;font-size:22px}
+.controls{display:flex;gap:8px;margin-bottom:16px}
+.controls input{flex:1;padding:10px 12px;border:1px solid #d6dde6;border-radius:8px}
+.controls button{padding:10px 12px;border-radius:8px;border:0;background:#2563eb;color:#fff;cursor:pointer}
+.controls button#locBtn{background:#10b981}
+.card{padding:16px;border-radius:8px;border:1px solid #eef2f7;background:linear-gradient(0deg,rgba(255,255,255,0.6),rgba(255,255,255,0.6))}
+.hidden{display:none}
+.large{font-size:40px;margin:0}
+.row{display:flex;gap:12px;align-items:center}
+.col{flex:1}
+.muted{color:#6b7280;margin:6px 0}
+#icon{width:96px;height:96px;object-fit:contain}
+.note{font-size:13px;color:#475569;margin-top:14px}
+code{background:#f1f5f9;padding:3px 6px;border-radius:4px}
+@media(max-width:520px){.row{flex-direction:column;align-items:flex-start}#icon{width:72px;height:72px}}

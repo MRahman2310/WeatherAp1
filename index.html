@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Simple Weather App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Simple Weather App</h1>
+
+    <div class="controls">
+      <input id="cityInput" type="text" placeholder="Enter city name (e.g. London)" />
+      <button id="searchBtn">Search</button>
+      <button id="locBtn">Use My Location</button>
+    </div>
+
+    <section id="result" class="card hidden">
+      <h2 id="location"></h2>
+      <div class="row">
+        <div class="col">
+          <p id="temp" class="large"></p>
+          <p id="desc" class="muted"></p>
+        </div>
+        <div class="col">
+          <p id="feels"></p>
+          <p id="humidity"></p>
+          <p id="wind"></p>
+        </div>
+      </div>
+      <img id="icon" alt="weather icon" />
+    </section>
+
+    <p class="note">This app uses <a href="https://openweathermap.org/api" target="_blank" rel="noreferrer">OpenWeatherMap</a> API. Add your API key in <code>script.js</code>.</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
